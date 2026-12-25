@@ -199,3 +199,5 @@ body {
   .pub.has-img { grid-template-columns: 1fr 240px; }
 }
 @media (min-width: 992px) { .home-grid { grid-template-columns: 2fr 1fr; } }
+.lang-switch { border-left: 1px solid rgba(255, 255, 255, 0.35); }
+@media (max-width: 991.98px) { .lang-switch { border-left: 0; border-top: 1px solid rgba(255, 255, 255, 0.35); } }

@@ -1,0 +1,6 @@
+{% assign t = site.data.i18n[page.lang] %}<h1>{{ page.title }}</h1>
+<p>{{ t.gallery_intro }}</p>
+<div class="gallery-grid">
+{% for item in site.data.figures %}{% assign key = item[0] %}{% capture fig %}{% include figure.html id=key %}{% endcapture %}{{ fig | remove: ' markdown="0"' }}
+{% endfor %}
+</div>

@@ -1,0 +1,36 @@
+{% assign t = site.data.i18n[page.lang] %}<h1>{{ page.title }}</h1>
+<p>{{ t.pub_intro }}</p>
+<div class="pub-filters">
+<button class="btn btn-sm btn-outline-primary tag-filter active" data-tag="" aria-pressed="true">{{ t.all }}</button>
+{% for tag in site.data.publication_tags %}<button class="btn btn-sm btn-outline-primary tag-filter" data-tag="{{ tag.name }}" aria-pressed="false">{% if page.lang == 'tr' %}{{ tag.tr }}{% else %}{{ tag.name }}{% endif %}</button>
+{% endfor %}
+<p class="smalltxt text-muted" role="status" aria-live="polite" id="pub-status">{{ site.publications.size }} {{ t.pub_count }}</p>
+</div>
+{% assign sorted = site.publications | sort: "pub_date" | reverse %}
+{% for p in sorted %}
+<article class="pub{% if p.figure %} has-img{% endif %}" data-tags="{{ p.tags | join: '|' }}">
+<div>
+<h2><a href="https://doi.org/{{ p.doi }}">{{ p.title }}</a></h2>
+<p>{{ p.authors | markdownify | remove: '<p>' | remove: '</p>' }}</p>
+<p><i>{{ p.journal }}</i>{% if p.details != "" %} {{ p.details }}{% endif %}. {{ p.pub_date | slice: 0, 4 }}.{% if p.open_access %} {{ t.open_access }} ({{ p.open_access }}).{% endif %}</p>
+<p class="smalltxt">DOI: <a href="https://doi.org/{{ p.doi }}">{{ p.doi }}</a>{% if p.dataset %}<br>{{ t.dataset }}: <a href="https://doi.org/{{ p.dataset }}">{{ p.dataset }}</a>{% endif %}</p>
+</div>
+{% if p.figure %}{% assign f = site.data.figures[p.figure] %}<div><img src="{{ '/static/img/pub/' | append: f.file | relative_url }}" alt="{% if page.lang == 'tr' %}{{ f.alt_tr | escape }}{% else %}{{ f.alt | escape }}{% endif %}" loading="lazy" decoding="async"><p class="credit">{{ t.from_paper }} <a href="{{ f.lic_url }}">{{ f.lic }}</a>.</p></div>{% endif %}
+</article>
+{% endfor %}
+<script>
+document.querySelectorAll('.tag-filter').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    var tag = btn.getAttribute('data-tag'), shown = 0;
+    document.querySelectorAll('.tag-filter').forEach(function (b) {
+      b.classList.toggle('active', b === btn);
+      b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+    });
+    document.querySelectorAll('.pub').forEach(function (p) {
+      p.hidden = tag !== '' && p.getAttribute('data-tags').split('|').indexOf(tag) < 0;
+      if (!p.hidden) { shown++; }
+    });
+    document.getElementById('pub-status').textContent = shown + ' {{ t.pub_count }}' + (tag ? ' {{ t.tagged }} ' + btn.textContent : '');
+  });
+});
+</script>

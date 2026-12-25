@@ -1,13 +1,13 @@
-<h2 class="h3">Contact</h2>
-<p>Assoc. Prof. Muhammet Muaz Yalçın<br>
-Department of Mechanical Engineering<br>
-Sakarya University<br>
-Building M7, Room 7262<br>
-Esentepe Campus, Serdivan, Sakarya<br>
+<h2 class="h3">{{ t.contact }}</h2>
+<p>{{ t.pi }}<br>
+{{ t.department }}<br>
+{{ t.university }}<br>
+{{ t.room }}<br>
+{{ t.campus }}<br>
 myalcin (at) sakarya.edu.tr</p>
-<h2 class="h3">Joining the lab</h2>
-<p>Students interested in lattices, crashworthiness or 3D printing can read the <a href="{{ '/join/' | relative_url }}">Join page</a>.</p>
-<h2 class="h3">Recent papers</h2>
+<h2 class="h3">{{ t.joining }}</h2>
+<p>{{ t.joining_text }} <a href="{{ '/join/' | prepend: t.prefix | relative_url }}">{{ t.joining_link }}</a>{{ t.joining_after }}</p>
+<h2 class="h3">{{ t.recent }}</h2>
 <ul>
-{% for post in site.posts limit: 4 %}<li><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
+{% assign posts = site.posts | where: "lang", page.lang %}{% for post in posts limit: 4 %}<li><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
 {% endfor %}</ul>

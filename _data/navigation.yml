@@ -1,7 +1,7 @@
-- {name: research, link: "/research/", group: research}
-- {name: members, link: "/members/", group: members}
-- {name: publications, link: "/publications/", group: publications}
-- {name: news, link: "/news/", group: news}
-- {name: gallery, link: "/gallery/", group: gallery}
-- {name: join, link: "/join/", group: join}
-- {name: contact, link: "/contact/", group: contact}
+- {link: "/research/", group: research}
+- {link: "/members/", group: members}
+- {link: "/publications/", group: publications}
+- {link: "/news/", group: news}
+- {link: "/gallery/", group: gallery}
+- {link: "/join/", group: join}
+- {link: "/contact/", group: contact}

@@ -1,28 +1,32 @@
-<!DOCTYPE html>
-<html lang="en">
+{% assign t = site.data.i18n[page.lang] %}<!DOCTYPE html>
+<html lang="{{ page.lang }}">
   <head>
     <meta charset="utf-8">
-    {% if page.title == site.name %}{% assign full_title = page.title %}{% else %}{% capture full_title %}{{ page.title }} | {{ site.name }}{% endcapture %}{% endif %}
+    {% if page.title == t.site_name %}{% assign full_title = page.title %}{% else %}{% capture full_title %}{{ page.title }} | {{ t.site_name }}{% endcapture %}{% endif %}
     <title>{{ full_title | strip | escape }}</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    {% assign page_description = page.description | default: site.description | strip | escape %}
+    {% assign page_description = page.description | default: t.description | strip | escape %}
     <meta name="description" content="{{ page_description }}">
     <meta name="theme-color" content="#1d2b36">
-    <meta property="og:site_name" content="{{ site.name | escape }}">
+    <meta property="og:site_name" content="{{ t.site_name | escape }}">
     <meta property="og:type" content="website">
     <meta property="og:title" content="{{ full_title | strip | escape }}">
     <meta property="og:description" content="{{ page_description }}">
     <meta property="og:url" content="{{ page.url | absolute_url }}">
     <meta property="og:image" content="{{ '/static/img/site/og-card.jpg' | absolute_url }}">
     <meta name="twitter:card" content="summary_large_image">
+    {% if page.lang == 'tr' %}{% assign en_url = page.url | remove_first: '/tr' %}{% assign tr_url = page.url %}{% else %}{% assign en_url = page.url %}{% assign tr_url = page.url | prepend: '/tr' %}{% endif %}
+    {% if page.url == '/404.html' %}{% assign en_url = '/' %}{% assign tr_url = '/tr/' %}{% else %}<link rel="alternate" hreflang="en" href="{{ en_url | absolute_url }}">
+    <link rel="alternate" hreflang="tr" href="{{ tr_url | absolute_url }}">
+    <link rel="alternate" hreflang="x-default" href="{{ en_url | absolute_url }}">{% endif %}
     <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="any">
     <link rel="apple-touch-icon" href="{{ '/static/img/site/apple-touch-icon.png' | relative_url }}">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "ResearchOrganization",
-      "name": {{ site.name | jsonify }},
-      "description": {{ site.description | jsonify }},
+      "name": {{ t.site_name | jsonify }},
+      "description": {{ t.description | jsonify }},
       "parentOrganization": {"@type": "CollegeOrUniversity", "name": "Sakarya University", "url": "https://www.sakarya.edu.tr"},
       "employee": {"@type": "Person", "name": "Muhammet Muaz Yalçın", "identifier": "https://orcid.org/0000-0003-4818-7591"}
     }
@@ -31,17 +35,18 @@
     <link rel="stylesheet" href="{{ '/static/css/custom.css' | relative_url }}">
   </head>
   <body>
-    <a class="skip-link" href="#main">Skip to main content</a>
+    <a class="skip-link" href="#main">{{ t.skip }}</a>
     <nav class="navbar navbar-expand-lg navbar-dark" aria-label="Main">
-      <a class="navbar-brand" href="{{ '/' | relative_url }}">{{ site.short_name }} <span class="brand-sub">Sakarya University</span></a>
-      <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+      <a class="navbar-brand" href="{{ '/' | prepend: t.prefix | relative_url }}">{{ site.short_name }} <span class="brand-sub">{{ t.university }}</span></a>
+      <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="{{ t.toggle }}">
         <span class="navbar-toggler-icon"></span>
       </button>
       <div class="navbar-collapse collapse" id="navbarContent">
         <ul class="navbar-nav ml-auto">
           {% for link in site.data.navigation %}
-          <li class="nav-item{% if page.group == link.group %} active{% endif %}"><a class="nav-link" href="{{ link.link | relative_url }}"{% if page.group == link.group %} aria-current="page"{% endif %}>{{ link.name }}</a></li>
+          <li class="nav-item{% if page.group == link.group %} active{% endif %}"><a class="nav-link" href="{{ link.link | prepend: t.prefix | relative_url }}"{% if page.group == link.group %} aria-current="page"{% endif %}>{{ t.nav[link.group] }}</a></li>
           {% endfor %}
+          <li class="nav-item lang-switch"><a class="nav-link" lang="{{ t.switch_code }}" hreflang="{{ t.switch_code }}" href="{% if page.lang == 'tr' %}{{ en_url | relative_url }}{% else %}{{ tr_url | relative_url }}{% endif %}">{{ t.switch_label }}</a></li>
         </ul>
       </div>
     </nav>

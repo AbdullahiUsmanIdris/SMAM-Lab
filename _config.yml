@@ -21,3 +21,10 @@ collections:
     output: false
   publications:
     output: false
+
+# Everything in tr/ is Turkish; everything else is English.
+defaults:
+  - scope: {path: ""}
+    values: {lang: en}
+  - scope: {path: "tr"}
+    values: {lang: tr}

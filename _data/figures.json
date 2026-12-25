@@ -8,7 +8,9 @@
   "lic_url": "https://creativecommons.org/licenses/by/4.0/",
   "w": 1200,
   "h": 1004,
-  "change": "Resized."
+  "change": "Resized.",
+  "alt_tr": "Oktet birim hücre ve karşılaştırılan dört çubuk kesiti: dairesel, dikdörtgen, eliptik ve kare.",
+  "change_tr": "Yeniden boyutlandırıldı."
  },
  "octet-crushed": {
   "file": "octet-crushed.jpg",
@@ -19,7 +21,9 @@
   "lic_url": "https://creativecommons.org/licenses/by/4.0/",
   "w": 1200,
   "h": 522,
-  "change": "Resized."
+  "change": "Resized.",
+  "alt_tr": "Dairesel çubuklu PA12 oktet kafesin eksenel ezilme sonrası hâli; kırılan yüzey çubukları ve burkulan yan çubuklar görülüyor.",
+  "change_tr": "Yeniden boyutlandırıldı."
  },
  "beam-printing": {
   "file": "beam-printing.jpg",
@@ -30,7 +34,9 @@
   "lic_url": "https://creativecommons.org/licenses/by/4.0/",
   "w": 1200,
   "h": 560,
-  "change": "Resized."
+  "change": "Resized.",
+  "alt_tr": "Çok katmanlı bir oktet kafes kirişin basılması.",
+  "change_tr": "Yeniden boyutlandırıldı."
  },
  "beam-regions": {
   "file": "beam-regions.jpg",
@@ -41,7 +47,9 @@
   "lic_url": "https://creativecommons.org/licenses/by/4.0/",
   "w": 1200,
   "h": 520,
-  "change": "Resized."
+  "change": "Resized.",
+  "alt_tr": "Üç nokta eğme altındaki oktet kafes kirişin deformasyon bölgeleri.",
+  "change_tr": "Yeniden boyutlandırıldı."
  },
  "beam-sandwich": {
   "file": "beam-sandwich.jpg",
@@ -52,7 +60,9 @@
   "lic_url": "https://creativecommons.org/licenses/by/4.0/",
   "w": 1200,
   "h": 496,
-  "change": "Resized."
+  "change": "Resized.",
+  "alt_tr": "Kübik (C) ve oktet (O) katmanları birleştiren sandviç kafes kirişler.",
+  "change_tr": "Yeniden boyutlandırıldı."
  },
  "resin-mlmt": {
   "file": "resin-mlmt.jpg",
@@ -63,7 +73,9 @@
   "lic_url": "https://creativecommons.org/licenses/by/4.0/",
   "w": 1200,
   "h": 643,
-  "change": "Resized."
+  "change": "Resized.",
+  "alt_tr": "Çok katmanlı, çok topolojili reçine kafesler: oktet-kübik-oktet ve kübik-oktet-kübik.",
+  "change_tr": "Yeniden boyutlandırıldı."
  },
  "unit-cells": {
   "file": "unit-cells.jpg",
@@ -74,7 +86,9 @@
   "lic_url": "https://creativecommons.org/licenses/by/4.0/",
   "w": 1200,
   "h": 613,
-  "change": "Resized."
+  "change": "Resized.",
+  "alt_tr": "Dairesel çubuklu oktet (solda) ve eşkenar dörtgen on iki yüzlü (sağda) birim hücreler.",
+  "change_tr": "Yeniden boyutlandırıldı."
  },
  "octet-fe": {
   "file": "octet-fe.jpg",
@@ -85,7 +99,9 @@
   "lic_url": "https://creativecommons.org/licenses/by/4.0/",
   "w": 1200,
   "h": 1119,
-  "change": "Resized."
+  "change": "Resized.",
+  "alt_tr": "Sabit alt plaka ile hareketli vurucu arasındaki oktet birim hücrenin sonlu elemanlar modeli.",
+  "change_tr": "Yeniden boyutlandırıldı."
  },
  "fgl-overview": {
   "file": "fgl-overview.jpg",
@@ -96,7 +112,9 @@
   "lic_url": "https://creativecommons.org/licenses/by/4.0/",
   "w": 1200,
   "h": 800,
-  "change": "Resized."
+  "change": "Resized.",
+  "alt_tr": "Çok malzemeli eriyik yığma modelleme ile üretilen fonksiyonel derecelendirilmiş polimer kafeslere genel bakış.",
+  "change_tr": "Yeniden boyutlandırıldı."
  },
  "fgl-network": {
   "file": "fgl-network.jpg",
@@ -107,7 +125,9 @@
   "lic_url": "https://creativecommons.org/licenses/by/4.0/",
   "w": 1200,
   "h": 986,
-  "change": "Resized."
+  "change": "Resized.",
+  "alt_tr": "Derlemedeki 65 temel çalışmada geçen kavramların birlikte kullanım ağı.",
+  "change_tr": "Yeniden boyutlandırıldı."
  },
  "nested-tubes": {
   "file": "nested-tubes.jpg",
@@ -118,7 +138,9 @@
   "lic_url": "https://creativecommons.org/licenses/by/4.0/",
   "w": 1200,
   "h": 2416,
-  "change": "Resized."
+  "change": "Resized.",
+  "alt_tr": "İç içe tüp düzenleri: modeller ve deney numuneleri.",
+  "change_tr": "Yeniden boyutlandırıldı."
  },
  "gfrp-crushing": {
   "file": "gfrp-crushing.jpg",
@@ -129,7 +151,9 @@
   "lic_url": "https://creativecommons.org/licenses/by/4.0/",
   "w": 1200,
   "h": 910,
-  "change": "Resized."
+  "change": "Resized.",
+  "alt_tr": "Üç farklı boy düzenindeki boş, iç içe cam fiber takviyeli tüplerin ezilme aşamaları.",
+  "change_tr": "Yeniden boyutlandırıldı."
  },
  "drain-pan": {
   "file": "drain-pan.jpg",
@@ -140,7 +164,9 @@
   "lic_url": "https://creativecommons.org/licenses/by/4.0/",
   "w": 1200,
   "h": 1187,
-  "change": "Resized."
+  "change": "Resized.",
+  "alt_tr": "Poliüretan köpük dolgulu, 3B baskılı yoğuşma tavası numunesinin kesiti; yerel boşluklar görülüyor.",
+  "change_tr": "Yeniden boyutlandırıldı."
  },
  "ballistic-fe": {
   "file": "ballistic-fe.jpg",
@@ -151,7 +177,9 @@
   "lic_url": "https://creativecommons.org/licenses/by/4.0/",
   "w": 1200,
   "h": 499,
-  "change": "Resized."
+  "change": "Resized.",
+  "alt_tr": "Çelik küre ile 8 katlı karbon fiber/PPS plakanın sonlu elemanlar modeli.",
+  "change_tr": "Yeniden boyutlandırıldı."
  },
  "bwb-uav": {
   "file": "bwb-uav.jpg",
@@ -162,7 +190,9 @@
   "lic_url": "https://creativecommons.org/licenses/by/4.0/",
   "w": 1200,
   "h": 988,
-  "change": "Resized."
+  "change": "Resized.",
+  "alt_tr": "Gövdeyle bütünleşik kanatlı insansız hava aracının 0,2 Mach için başlangıç ve optimize edilmiş geometrisi.",
+  "change_tr": "Yeniden boyutlandırıldı."
  },
  "pla-bending": {
   "file": "pla-bending.jpg",
@@ -173,7 +203,9 @@
   "lic_url": "https://creativecommons.org/licenses/by-nc/4.0/",
   "w": 828,
   "h": 444,
-  "change": "Cropped and resized."
+  "change": "Cropped and resized.",
+  "alt_tr": "Tough-PLA kafes kiriş için üç nokta eğme deney düzeneği.",
+  "change_tr": "Kırpıldı ve yeniden boyutlandırıldı."
  },
  "strut-orientation": {
   "file": "strut-orientation.jpg",
@@ -184,6 +216,8 @@
   "lic_url": "https://creativecommons.org/licenses/by-nc/4.0/",
   "w": 564,
   "h": 142,
-  "change": "Resized."
+  "change": "Resized.",
+  "alt_tr": "Çubuk yönelimleri işaretlenmiş kübik, oktet ve hacim merkezli kübik (BCC) birim hücreler.",
+  "change_tr": "Yeniden boyutlandırıldı."
  }
 }

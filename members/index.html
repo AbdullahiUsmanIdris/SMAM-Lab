@@ -4,17 +4,4 @@ layout: default
 group: members
 description: People in the Structural Mechanics and Additive Manufacturing Lab at Sakarya University.
 ---
-<h1>Members</h1>
-{% assign people = site.members | sort: "order" %}
-{% for m in people %}
-<section class="member">
-<div><img src="{{ m.image | relative_url }}" alt="{{ m.image_alt }}" width="480" height="480"></div>
-<div>
-<h2 class="h4">{{ m.name }}</h2>
-<p><strong>{{ m.role }}</strong></p>
-{{ m.content | markdownify }}
-<p class="smalltxt">{% if m.email %}Email: {{ m.email }}<br>{% endif %}{% if m.website %}Website: <a href="{{ m.website }}">{{ m.website | remove: "https://" }}</a><br>{% endif %}{% if m.orcid %}ORCID: <a href="https://orcid.org/{{ m.orcid }}">{{ m.orcid }}</a>{% endif %}</p>
-</div>
-</section>
-{% endfor %}
-<p class="credit">The lattice image stands in for a portrait. It is cropped from a figure in <a href="https://doi.org/10.3390/met16040426">Metals 2026, 16, 426</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+{% include pages/members.html %}

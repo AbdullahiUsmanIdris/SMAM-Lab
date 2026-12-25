@@ -1,0 +1,14 @@
+{% assign t = site.data.i18n[page.lang] %}<h1>{{ page.title }}</h1>
+{% assign people = site.members | sort: "order" %}
+{% for m in people %}
+<section class="member">
+<div><img src="{{ m.image | relative_url }}" alt="{% if page.lang == 'tr' %}{{ m.image_alt_tr }}{% else %}{{ m.image_alt }}{% endif %}" width="480" height="480"></div>
+<div>
+<h2 class="h4">{{ m.name }}</h2>
+<p><strong>{% if page.lang == 'tr' %}{{ m.role_tr }}{% else %}{{ m.role }}{% endif %}</strong></p>
+{% if page.lang == 'tr' %}{{ m.bio_tr | markdownify }}{% else %}{{ m.content | markdownify }}{% endif %}
+<p class="smalltxt">{% if m.email %}{{ t.email }}: {{ m.email }}<br>{% endif %}{% if m.website %}{{ t.website }}: <a href="{{ m.website }}">{{ m.website | remove: "https://" }}</a><br>{% endif %}{% if m.orcid %}ORCID: <a href="https://orcid.org/{{ m.orcid }}">{{ m.orcid }}</a>{% endif %}</p>
+</div>
+</section>
+{% endfor %}
+<p class="credit">{{ t.lattice_note }} <a href="https://doi.org/10.3390/met16040426">Metals 2026, 16, 426</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>

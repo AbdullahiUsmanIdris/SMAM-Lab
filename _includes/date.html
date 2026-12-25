@@ -1,0 +1,1 @@
+{% if page.lang == 'tr' %}{% assign mon = include.date | date: "%-m" | minus: 1 %}{% assign months = "Ocak,Şubat,Mart,Nisan,Mayıs,Haziran,Temmuz,Ağustos,Eylül,Ekim,Kasım,Aralık" | split: "," %}{{ include.date | date: "%-d" }} {{ months[mon] }} {{ include.date | date: "%Y" }}{% else %}{{ include.date | date_to_long_string }}{% endif %}

@@ -18,6 +18,15 @@ Push to a GitHub repository, then turn on Pages under Settings > Pages. The addr
 - News: `_posts/YYYY-MM-DD-title.md`.
 - Figures and credits: `static/img/pub/` and `_data/figures.json`.
 
+## Turkish version
+
+Pages under `tr/` mirror the English ones. Update both when you change text.
+
+- Shared labels: `_data/i18n.yml`
+- People: `role_tr`, `image_alt_tr` and `bio_tr` in each `_members/` file
+- News: a file with the same name in `_posts/` and `tr/_posts/`
+- Figure captions: `alt_tr` in `_data/figures.json`
+
 ## Image licences
 
 Figures are CC BY 4.0 or CC BY-NC 4.0, not MIT. Sources are in `_data/figures.json` and on the gallery page. The two CC BY-NC figures cannot be used commercially.

@@ -1,0 +1,9 @@
+{% assign t = site.data.i18n[page.lang] %}<h1>{{ page.title }}</h1>
+{% assign posts = site.posts | where: "lang", page.lang %}{% for post in posts %}
+<article class="post">
+<hr>
+<h2 class="h4"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+<p class="text-muted">{% include date.html date=post.date %}</p>
+{{ post.excerpt }}
+</article>
+{% endfor %}

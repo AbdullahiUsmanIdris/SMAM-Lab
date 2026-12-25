@@ -1,8 +1,8 @@
-- name: Lattice Structures
-- name: Additive Manufacturing
-- name: Crashworthiness
-- name: Thin-Walled Tubes
-- name: Composites
-- name: Foam Filling
-- name: Numerical Modeling
-- name: Design and Optimization
+- {name: Lattice Structures, tr: Kafes Yapılar}
+- {name: Additive Manufacturing, tr: Eklemeli İmalat}
+- {name: Crashworthiness, tr: Çarpışma Dayanımı}
+- {name: Thin-Walled Tubes, tr: İnce Cidarlı Tüpler}
+- {name: Composites, tr: Kompozitler}
+- {name: Foam Filling, tr: Köpük Dolgu}
+- {name: Numerical Modeling, tr: Sayısal Modelleme}
+- {name: Design and Optimization, tr: Tasarım ve Optimizasyon}
