@@ -3,7 +3,7 @@ name: Muhammet Muaz Yalçın
 order: 1
 role: "Principal Investigator, Associate Professor"
 image: /static/img/members/yalcin.jpg
-image_alt: "Octet lattice unit cell"
+image_alt: "Portrait of Muhammet Muaz Yalçın"
 email: "myalcin (at) sakarya.edu.tr"
 website: https://myalcin.sakarya.edu.tr
 orcid: 0000-0003-4818-7591
