@@ -1,0 +1,21 @@
+    </main>
+    <hr>
+    <footer id="footer">
+      <div class="container">
+        <p class="smalltxt">{{ site.name }}, Department of Mechanical Engineering, <a href="https://www.sakarya.edu.tr">Sakarya University</a>.
+        Images come from the lab's papers; sources and licences are in the <a href="{{ '/gallery/' | relative_url }}">gallery</a>.</p>
+        <p class="smalltxt text-muted">Site adapted from the open-source <a href="https://github.com/fraser-lab/fraser-lab.github.io">Fraser Lab website</a> (MIT licence).</p>
+      </div>
+    </footer>
+    <script>
+      document.addEventListener('click', function (event) {
+        var toggle = event.target.closest('[data-toggle="collapse"]');
+        if (!toggle) { return; }
+        var target = document.querySelector(toggle.getAttribute('data-target'));
+        if (!target) { return; }
+        var open = target.classList.toggle('show');
+        toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+    </script>
+  </body>
+</html>

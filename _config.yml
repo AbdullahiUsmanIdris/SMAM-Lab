@@ -1,0 +1,23 @@
+name: "Structural Mechanics and Additive Manufacturing Lab"
+short_name: "SMAM Lab"
+description: "Structural Mechanics and Additive Manufacturing Lab at Sakarya University, led by Muhammet Muaz Yalçın: 3D-printed lattices, crashworthiness and lightweight composite structures."
+
+# Site address. Change these if the repository moves.
+#   username.github.io repository -> url: "https://username.github.io", baseurl: ""
+#   any other repository name      -> url: "https://username.github.io", baseurl: "/repository-name"
+url: "https://abdullahiusmanidris.github.io"
+baseurl: "/SMAM-Lab"
+
+plugins: [jekyll-sitemap]
+permalink: pretty
+markdown: kramdown
+kramdown:
+  parse_block_html: true
+
+exclude: [Gemfile, Gemfile.lock, README.md, LICENSE, vendor/]
+
+collections:
+  members:
+    output: false
+  publications:
+    output: false

@@ -1,0 +1,12 @@
+---
+title: Gallery and image credits
+layout: default
+group: gallery
+description: Figures from the lab's open-access papers, with sources and licences.
+---
+<h1>Gallery and image credits</h1>
+<p>Every image on this site comes from an open-access paper co-authored by Muhammet Muaz Yalçın. Each entry names its source and licence.</p>
+<div class="gallery-grid">
+{% for item in site.data.figures %}{% assign key = item[0] %}{% capture fig %}{% include figure.html id=key %}{% endcapture %}{{ fig | remove: ' markdown="0"' }}
+{% endfor %}
+</div>

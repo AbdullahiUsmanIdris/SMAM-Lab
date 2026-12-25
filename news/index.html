@@ -1,0 +1,15 @@
+---
+title: News
+layout: default
+group: news
+description: Recent papers from the Structural Mechanics and Additive Manufacturing Lab.
+---
+<h1>News</h1>
+{% for post in site.posts %}
+<article class="post">
+<hr>
+<h2 class="h4"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+<p class="text-muted">{{ post.date | date_to_long_string }}</p>
+{{ post.excerpt }}
+</article>
+{% endfor %}

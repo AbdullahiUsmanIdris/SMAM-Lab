@@ -1,0 +1,189 @@
+{
+ "octet-sections": {
+  "file": "octet-sections.jpg",
+  "doi": "10.3390/polym17212817",
+  "cite": "Yalçın et al., Polymers 2025",
+  "alt": "Octet unit cell and the four strut cross-sections compared: circular, rectangular, elliptical and square.",
+  "lic": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+  "w": 1200,
+  "h": 1004,
+  "change": "Resized."
+ },
+ "octet-crushed": {
+  "file": "octet-crushed.jpg",
+  "doi": "10.3390/polym17212817",
+  "cite": "Yalçın et al., Polymers 2025",
+  "alt": "PA12 octet lattice with circular struts after axial crushing, showing fractured face struts and buckled side struts.",
+  "lic": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+  "w": 1200,
+  "h": 522,
+  "change": "Resized."
+ },
+ "beam-printing": {
+  "file": "beam-printing.jpg",
+  "doi": "10.3390/polym16212991",
+  "cite": "Yalçın, Polymers 2024",
+  "alt": "Printing of a multi-layer octet lattice beam.",
+  "lic": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+  "w": 1200,
+  "h": 560,
+  "change": "Resized."
+ },
+ "beam-regions": {
+  "file": "beam-regions.jpg",
+  "doi": "10.3390/polym16212991",
+  "cite": "Yalçın, Polymers 2024",
+  "alt": "Deformation regions of an octet lattice beam in three-point bending.",
+  "lic": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+  "w": 1200,
+  "h": 520,
+  "change": "Resized."
+ },
+ "beam-sandwich": {
+  "file": "beam-sandwich.jpg",
+  "doi": "10.3390/polym16212991",
+  "cite": "Yalçın, Polymers 2024",
+  "alt": "Sandwich lattice beams that combine cube (C) and octet (O) layers.",
+  "lic": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+  "w": 1200,
+  "h": 496,
+  "change": "Resized."
+ },
+ "resin-mlmt": {
+  "file": "resin-mlmt.jpg",
+  "doi": "10.3390/ma17194844",
+  "cite": "Bernard, Yalçın and ElSayed, Materials 2024",
+  "alt": "Multi-layer, multi-topology resin lattices: octet-cube-octet and cube-octet-cube.",
+  "lic": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+  "w": 1200,
+  "h": 643,
+  "change": "Resized."
+ },
+ "unit-cells": {
+  "file": "unit-cells.jpg",
+  "doi": "10.3390/met16040426",
+  "cite": "Bernard, Yalçın and ElSayed, Metals 2026",
+  "alt": "Octet (left) and rhombic dodecahedron (right) unit cells with circular struts.",
+  "lic": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+  "w": 1200,
+  "h": 613,
+  "change": "Resized."
+ },
+ "octet-fe": {
+  "file": "octet-fe.jpg",
+  "doi": "10.3390/met16040426",
+  "cite": "Bernard, Yalçın and ElSayed, Metals 2026",
+  "alt": "Finite element model of an octet unit cell between a fixed base plate and a moving impactor.",
+  "lic": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+  "w": 1200,
+  "h": 1119,
+  "change": "Resized."
+ },
+ "fgl-overview": {
+  "file": "fgl-overview.jpg",
+  "doi": "10.3390/polym18202483",
+  "cite": "Usman and Yalçın, Polymers 2026",
+  "alt": "Overview of functionally graded polymer lattices made by multi-material fused deposition modeling.",
+  "lic": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+  "w": 1200,
+  "h": 800,
+  "change": "Resized."
+ },
+ "fgl-network": {
+  "file": "fgl-network.jpg",
+  "doi": "10.3390/polym18202483",
+  "cite": "Usman and Yalçın, Polymers 2026",
+  "alt": "Co-occurrence network of concepts in the 65 core studies of the review.",
+  "lic": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+  "w": 1200,
+  "h": 986,
+  "change": "Resized."
+ },
+ "nested-tubes": {
+  "file": "nested-tubes.jpg",
+  "doi": "10.3390/app14219635",
+  "cite": "Yalçın and Özsoy, Applied Sciences 2024",
+  "alt": "Nested tube configurations: models and test specimens.",
+  "lic": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+  "w": 1200,
+  "h": 2416,
+  "change": "Resized."
+ },
+ "gfrp-crushing": {
+  "file": "gfrp-crushing.jpg",
+  "doi": "10.3390/polym18212661",
+  "cite": "Özsoy and Yalçın, Polymers 2026",
+  "alt": "Crushing sequence of empty nested GFRP tubes in three length arrangements.",
+  "lic": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+  "w": 1200,
+  "h": 910,
+  "change": "Resized."
+ },
+ "drain-pan": {
+  "file": "drain-pan.jpg",
+  "doi": "10.3390/machines14121480",
+  "cite": "Arman and Yalçın, Machines 2026",
+  "alt": "Section of a 3D-printed drain pan sample filled with polyurethane foam, showing local voids.",
+  "lic": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+  "w": 1200,
+  "h": 1187,
+  "change": "Resized."
+ },
+ "ballistic-fe": {
+  "file": "ballistic-fe.jpg",
+  "doi": "10.3390/polym18243198",
+  "cite": "Genel, Yalçın and Kahraman, Polymers 2026",
+  "alt": "Finite element model of a steel sphere and an 8-ply carbon fiber/PPS plate.",
+  "lic": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+  "w": 1200,
+  "h": 499,
+  "change": "Resized."
+ },
+ "bwb-uav": {
+  "file": "bwb-uav.jpg",
+  "doi": "10.3390/applmech7010005",
+  "cite": "Kang et al., Applied Mechanics 2026",
+  "alt": "Baseline and optimized blended-wing-body UAV geometry at Mach 0.2.",
+  "lic": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+  "w": 1200,
+  "h": 988,
+  "change": "Resized."
+ },
+ "pla-bending": {
+  "file": "pla-bending.jpg",
+  "doi": "10.16984/saufenbilder.1625576",
+  "cite": "Kutucu and Yalçın, Sakarya Univ. J. Sci. 2025",
+  "alt": "Three-point bending setup for a Tough-PLA lattice beam.",
+  "lic": "CC BY-NC 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "w": 828,
+  "h": 444,
+  "change": "Cropped and resized."
+ },
+ "strut-orientation": {
+  "file": "strut-orientation.jpg",
+  "doi": "10.35860/iarej.1460679",
+  "cite": "Yalçın, IAREJ 2024",
+  "alt": "Cube, octet and BCC unit cells with strut orientations marked.",
+  "lic": "CC BY-NC 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "w": 564,
+  "h": 142,
+  "change": "Resized."
+ }
+}
